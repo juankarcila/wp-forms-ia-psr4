@@ -1,0 +1,115 @@
+.forms-ia-admin-wrap {
+    --forms-ia-dark: #090d16;
+    --forms-ia-primary: #2563eb;
+    --forms-ia-primary-hover: #1d4ed8;
+    --forms-ia-green: #059669;
+    --forms-ia-red: #e11d48;
+    --forms-ia-slate-50: #f8fafc;
+    --forms-ia-slate-100: #f1f5f9;
+    --forms-ia-slate-200: #e2e8f0;
+    --forms-ia-slate-400: #94a3b8;
+    --forms-ia-slate-500: #64748b;
+    --forms-ia-slate-700: #334155;
+    --forms-ia-slate-900: #0f172a;
+
+    width: auto;
+    max-width: none;
+    margin: 20px 20px 40px 0;
+    color: var(--forms-ia-slate-700);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Helvetica, Arial, sans-serif;
+}
+
+.forms-ia-admin-wrap * {
+    box-sizing: border-box;
+}
+
+.forms-ia-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 24px 28px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    background:
+        radial-gradient(
+            circle at 90% 15%,
+            rgba(37, 99, 235, 0.18),
+            transparent 45%
+        ),
+        var(--forms-ia-dark);
+    box-shadow: 0 12px 30px -10px rgba(9, 13, 22, 0.45);
+}
+
+.forms-ia-header h1 {
+    padding: 0;
+    margin: 0 0 4px;
+    color: #fff;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.forms-ia-header p {
+    margin: 0;
+    color: var(--forms-ia-slate-400);
+    font-size: 13px;
+}
+
+.forms-ia-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 13px;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    border-radius: 999px;
+    background: rgba(16, 185, 129, 0.12);
+    color: #34d399;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.forms-ia-notice {
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    border: 1px solid;
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+.forms-ia-notice-success {
+    border-color: #a7f3d0;
+    background: #ecfdf5;
+    color: #065f46;
+}
+
+.forms-ia-notice-error {
+    border-color: #fecdd3;
+    background: #fff1f2;
+    color: #9f1239;
+}
+
+.forms-ia-save-button {
+    min-height: 40px !important;
+    padding: 0 20px !important;
+    border-color: var(--forms-ia-primary-hover) !important;
+    border-radius: 8px !important;
+    background: var(--forms-ia-primary) !important;
+    font-weight: 600 !important;
+}
+
+.forms-ia-save-button:hover {
+    background: var(--forms-ia-primary-hover) !important;
+}
+
+@media (max-width: 782px) {
+    .forms-ia-admin-wrap {
+        margin-right: 10px;
+    }
+
+    .forms-ia-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

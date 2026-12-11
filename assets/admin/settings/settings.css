@@ -1,0 +1,184 @@
+.forms-ia-settings-section {
+    display: grid;
+    grid-template-columns: minmax(210px, 280px) minmax(0, 1fr);
+    gap: 24px;
+    padding: 24px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.forms-ia-section-info h2 {
+    margin: 0 0 7px;
+    color: #0f172a;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.forms-ia-section-info p {
+    max-width: 260px;
+    margin: 0;
+    color: #64748b;
+    font-size: 12.5px;
+    line-height: 1.55;
+}
+
+.forms-ia-section-card {
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.forms-ia-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.forms-ia-section-card > .forms-ia-grid-2 + .forms-ia-grid-2,
+.forms-ia-section-card > .forms-ia-field + .forms-ia-grid-2,
+.forms-ia-section-card > .forms-ia-grid-2 + .forms-ia-field,
+.forms-ia-section-card > .forms-ia-check-card + .forms-ia-field {
+    margin-top: 18px;
+}
+
+.forms-ia-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #1e293b;
+    font-size: 12.5px;
+    font-weight: 700;
+}
+
+.forms-ia-field input[type="text"],
+.forms-ia-field input[type="password"],
+.forms-ia-field input[type="email"],
+.forms-ia-field input[type="url"],
+.forms-ia-field input[type="number"],
+.forms-ia-field select,
+.forms-ia-field textarea {
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #fff;
+    color: #0f172a;
+    font-size: 13px;
+    box-shadow: none;
+}
+
+.forms-ia-field textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.forms-ia-field input:focus,
+.forms-ia-field select:focus,
+.forms-ia-field textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 1px #2563eb;
+    outline: none;
+}
+
+.forms-ia-field p {
+    margin: 6px 0 0;
+    color: #64748b;
+    font-size: 11.5px;
+    line-height: 1.5;
+}
+
+.forms-ia-field code {
+    padding: 1px 4px;
+    border-radius: 4px;
+    background: #f1f5f9;
+    font-size: 11px;
+}
+
+.forms-ia-code {
+    min-height: 200px !important;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco,
+        Consolas, monospace;
+    font-size: 12px !important;
+    line-height: 1.5;
+}
+
+.forms-ia-check-card {
+    padding: 13px 15px;
+    margin-top: 18px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #f8fafc;
+}
+
+.forms-ia-check-card label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #0f172a;
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+.forms-ia-check-card input[type="checkbox"] {
+    margin: 0;
+}
+
+.forms-ia-check-card p {
+    margin: 6px 0 0 25px;
+    color: #64748b;
+    font-size: 11.5px;
+}
+
+.forms-ia-diagnostic {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 16px;
+    margin-top: 18px;
+    border-top: 1px solid #f1f5f9;
+}
+
+.forms-ia-diagnostic strong {
+    color: #1e293b;
+    font-size: 12.5px;
+}
+
+.forms-ia-diagnostic p {
+    margin: 3px 0 0;
+    color: #64748b;
+    font-size: 11.5px;
+}
+
+.forms-ia-settings-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding: 22px 0;
+}
+
+@media (max-width: 960px) {
+    .forms-ia-settings-section {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .forms-ia-section-info p {
+        max-width: none;
+    }
+}
+
+@media (max-width: 680px) {
+    .forms-ia-grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .forms-ia-section-card {
+        padding: 18px;
+    }
+
+    .forms-ia-diagnostic {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
